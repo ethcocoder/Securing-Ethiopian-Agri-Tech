@@ -1,0 +1,4 @@
+# ENSA Ethiopian Agri-Tech IoT Security — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+cryptography>=41.0.0    # AES-256-GCM, X25519 key exchange
