@@ -1,0 +1,106 @@
+version: '3.8'
+
+services:
+  # ENSA API Server
+  ensa-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ensa-api-server
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - ENSA_DB_PATH=/app/data/ensa_security.db
+      - ENSA_HMAC_KEY=${ENSA_HMAC_KEY:-ENSA_ETHIOPIA_AGRI_SECRET_2024}
+    volumes:
+      - ensa-data:/app/data
+      - ensa-logs:/app/data/logs
+    networks:
+      - ensa-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # MQTT Broker (for IoT devices)
+  mqtt-broker:
+    image: eclipse-mosquitto:2.0
+    container_name: ensa-mqtt-broker
+    ports:
+      - "1883:1883"
+      - "8883:8883"
+    volumes:
+      - ./configs/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ensa-mqtt-data:/mosquitto/data
+      - ensa-mqtt-logs:/mosquitto/log
+    networks:
+      - ensa-network
+    restart: unless-stopped
+
+  # Prometheus (Metrics Collection)
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: ensa-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./configs/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ensa-prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+    networks:
+      - ensa-network
+    restart: unless-stopped
+
+  # Grafana (Visualization)
+  grafana:
+    image: grafana/grafana:latest
+    container_name: ensa-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=${GRAFANA_PASSWORD:-admin}
+      - GF_USERS_ALLOW_SIGN_UP=false
+    volumes:
+      - ensa-grafana-data:/var/lib/grafana
+      - ./configs/grafana/dashboards:/etc/grafana/provisioning/dashboards:ro
+      - ./configs/grafana/datasources:/etc/grafana/provisioning/datasources:ro
+    networks:
+      - ensa-network
+    restart: unless-stopped
+    depends_on:
+      - prometheus
+
+  # PostgreSQL (Optional: for production database)
+  postgres:
+    image: postgres:15-alpine
+    container_name: ensa-postgres
+    environment:
+      - POSTGRES_DB=${POSTGRES_DB:-ensa_security}
+      - POSTGRES_USER=${POSTGRES_USER:-ensa}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-ensa_secure_2024}
+    volumes:
+      - ensa-postgres-data:/var/lib/postgresql/data
+    networks:
+      - ensa-network
+    restart: unless-stopped
+    profiles:
+      - production
+
+networks:
+  ensa-network:
+    driver: bridge
+
+volumes:
+  ensa-data:
+  ensa-logs:
+  ensa-mqtt-data:
+  ensa-mqtt-logs:
+  ensa-prometheus-data:
+  ensa-grafana-data:
+  ensa-postgres-data:
