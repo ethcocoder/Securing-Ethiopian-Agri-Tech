@@ -1,0 +1,102 @@
+2026-05-16 14:06:56,604 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:06:56,604 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:06:56,604 [INFO] ENSA.IoTMonitor —   ENSA Ethiopian Agri-Tech IoT Security Monitor — READY
+2026-05-16 14:06:56,604 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:06:56,604 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:07:04,057 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:07:04,057 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:07:04,057 [INFO] ENSA.IoTMonitor —   ENSA Ethiopian Agri-Tech IoT Security Monitor — READY
+2026-05-16 14:07:04,057 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:07:04,057 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:07:04,065 [INFO] ENSA.NIDS — ENSA NIDS initialized with 8 rules.
+2026-05-16 14:07:04,065 [WARNING] ENSA.NIDS — [BLOCK] ENSA-001 | SSH Brute Force Attempt | src=10.50.1.1:55000 dst=10.50.1.5:22
+2026-05-16 14:07:04,066 [WARNING] ENSA.NIDS — [ALERT] ENSA-004 | Port Scan Detected | src=10.50.1.1:55000 dst=10.50.1.5:22
+2026-05-16 14:07:04,066 [WARNING] ENSA.NIDS — [ALERT] ENSA-005 | Unauthorized External IP Communication | src=10.50.1.1:55000 dst=10.50.1.5:22
+2026-05-16 14:07:04,066 [WARNING] ENSA.NIDS — [ALERT] ENSA-004 | Port Scan Detected | src=10.50.2.1:44000 dst=10.50.1.1:1883
+2026-05-16 14:07:04,066 [WARNING] ENSA.NIDS — [ALERT] ENSA-005 | Unauthorized External IP Communication | src=10.50.2.1:44000 dst=10.50.1.1:1883
+2026-05-16 14:07:04,066 [WARNING] ENSA.NIDS — [BLOCK] ENSA-007 | Default Credential Attempt | src=10.50.2.1:44000 dst=10.50.1.1:1883
+2026-05-16 14:07:04,071 [INFO] ENSA.Dashboard — ENSA SOC Dashboard initialized.
+2026-05-16 14:07:04,071 [INFO] ENSA.Dashboard — Device registered: ETH-SOIL-001 | Oromia | soil_moisture
+2026-05-16 14:07:04,071 [INFO] ENSA.Dashboard — Device registered: ETH-TEMP-002 | Amhara | temperature
+2026-05-16 14:09:41,964 [INFO] ENSA.Dashboard — ENSA SOC Dashboard initialized.
+2026-05-16 14:09:41,964 [INFO] ENSA.Dashboard — Device registered: ETH-SOIL-TIGRAY-001 | Tigray | soil_moisture
+2026-05-16 14:09:41,964 [INFO] ENSA.Dashboard — Device registered: ETH-TEMP-OROMIA-002 | Oromia | temperature
+2026-05-16 14:09:41,964 [INFO] ENSA.Dashboard — Device registered: ETH-WEATHER-AMHARA-003 | Amhara | weather_station
+2026-05-16 14:09:41,964 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:09:41,964 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:09:41,964 [INFO] ENSA.IoTMonitor —   ENSA Ethiopian Agri-Tech IoT Security Monitor — READY
+2026-05-16 14:09:41,964 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:09:41,964 [INFO] ENSA.NIDS — ENSA NIDS initialized with 8 rules.
+2026-05-16 14:09:41,964 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:09:41,964 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00001] [HIGH] ETH-SOIL-TIGRAY-001: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,964 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00002] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00003] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00004] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00005] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00006] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00007] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00008] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00009] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00010] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,965 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00011] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00012] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00013] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00014] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00015] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00016] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00017] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00018] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00019] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00020] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00021] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00022] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,966 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00023] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00024] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00025] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00026] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00027] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00028] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00029] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00030] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00031] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00032] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00033] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,967 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00034] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00035] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00036] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00037] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00038] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00039] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00040] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00041] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00042] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00043] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00044] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00045] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,968 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00046] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00047] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00048] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00049] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00050] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00051] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00052] [HIGH] ETH-TEMP-OROMIA-002: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:41,969 [WARNING] ENSA.NIDS — [BLOCK] ENSA-001 | SSH Brute Force Attempt | src=203.0.113.50:4444 dst=10.50.3.100:22
+2026-05-16 14:09:41,969 [WARNING] ENSA.NIDS — [ALERT] ENSA-004 | Port Scan Detected | src=203.0.113.50:4444 dst=10.50.3.100:22
+2026-05-16 14:09:41,969 [WARNING] ENSA.NIDS — [ALERT] ENSA-005 | Unauthorized External IP Communication | src=203.0.113.50:4444 dst=10.50.3.100:22
+2026-05-16 14:09:41,970 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00053] [HIGH] ETH-SOIL-TIGRAY-001: Invalid HMAC signature — possible spoofing/tampering
+2026-05-16 14:09:54,014 [INFO] ENSA.Dashboard — ENSA SOC Dashboard initialized.
+2026-05-16 14:09:54,015 [INFO] ENSA.Dashboard — Device registered: ETH-SOIL-TIGRAY-001 | Tigray | soil_moisture
+2026-05-16 14:09:54,015 [INFO] ENSA.Dashboard — Device registered: ETH-TEMP-OROMIA-002 | Oromia | temperature
+2026-05-16 14:09:54,015 [INFO] ENSA.Dashboard — Device registered: ETH-WEATHER-AMHARA-003 | Amhara | weather_station
+2026-05-16 14:09:54,015 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:09:54,015 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:09:54,015 [INFO] ENSA.IoTMonitor —   ENSA Ethiopian Agri-Tech IoT Security Monitor — READY
+2026-05-16 14:09:54,015 [INFO] ENSA.IoTMonitor — ============================================================
+2026-05-16 14:09:54,015 [INFO] ENSA.NIDS — ENSA NIDS initialized with 8 rules.
+2026-05-16 14:09:54,015 [INFO] ENSA.IoTMonitor — PacketAuthenticator initialized with HMAC-SHA256.
+2026-05-16 14:09:54,017 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00001] [MEDIUM] ETH-TEMP-OROMIA-002: Statistical anomaly detected (z=6.67): temperature=58.0
+2026-05-16 14:09:54,017 [WARNING] ENSA.NIDS — [BLOCK] ENSA-001 | SSH Brute Force Attempt | src=203.0.113.50:4444 dst=10.50.3.100:22
+2026-05-16 14:09:54,017 [WARNING] ENSA.NIDS — [ALERT] ENSA-004 | Port Scan Detected | src=203.0.113.50:4444 dst=10.50.3.100:22
+2026-05-16 14:09:54,017 [WARNING] ENSA.NIDS — [ALERT] ENSA-005 | Unauthorized External IP Communication | src=203.0.113.50:4444 dst=10.50.3.100:22
+2026-05-16 14:09:54,017 [WARNING] ENSA.IoTMonitor — [RANGE] soil_moisture value 150.0 outside [0.0, 100.0]
+2026-05-16 14:09:54,017 [ERROR] ENSA.IoTMonitor — [ALERT ENSA-ALERT-00002] [MEDIUM] ETH-SOIL-TIGRAY-001: Out-of-range reading: soil_moisture=150.0

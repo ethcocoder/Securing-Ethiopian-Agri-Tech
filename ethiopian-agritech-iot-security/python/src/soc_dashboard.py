@@ -64,6 +64,7 @@ class SOCDashboard:
         self._devices: Dict[str, DeviceStatus] = {}
         self._events: List[Dict] = []
         self._report_counter = 0
+        self.compliance_history: List[Dict] = [] # Stores {'timestamp': ..., 'score': ...}
         self._start_time = datetime.utcnow()
         logger.info("ENSA SOC Dashboard initialized.")
 
@@ -111,6 +112,10 @@ class SOCDashboard:
         # Compliance score: penalize for critical alerts and offline devices
         total = len(self._devices) or 1
         score = max(0.0, 100.0 - (critical * 5) - ((total - online) / total * 20))
+        self.compliance_history.append({
+            "timestamp": now.isoformat(),
+            "score": round(score, 2)
+        })
 
         report = ENSAReport(
             report_id=f"ENSA-RPT-{self._report_counter:04d}",
@@ -161,6 +166,8 @@ class SOCDashboard:
         print(f"  Critical/High : {report.critical_alerts}")
         print(f"  Regions       : {', '.join(report.regions_covered) or 'None registered'}")
         print(f"  Compliance    : {report.ensa_compliance_score:.1f} / 100")
+        if len(self.compliance_history) > 1:
+            print(f"  Last 5 Scores : {[s['score'] for s in self.compliance_history[-5:]]}")
         print("─" * 62)
         print("  Threat Summary:")
         for t in report.top_threats:

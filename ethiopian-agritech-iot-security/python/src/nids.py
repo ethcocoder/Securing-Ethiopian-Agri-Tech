@@ -37,6 +37,7 @@ class IDS_Rule:
     protocol: Optional[str] = None   # "TCP", "UDP", "ICMP", None=any
     src_ip: Optional[str] = None     # CIDR or IP, None=any
     dst_ip: Optional[str] = None
+    src_port: Optional[int] = None
     dst_port: Optional[int] = None
     payload_pattern: Optional[str] = None   # regex
     severity: int = 2  # 1=Low, 2=Medium, 3=High, 4=Critical
